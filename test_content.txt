@@ -1,0 +1,1 @@
+This is a test PDF document for testing the RAG chat system. It contains sample text to verify that PDF processing is working correctly. The system should be able to extract this text and create embeddings for semantic search.
